@@ -1,6 +1,7 @@
 package com.example.spacesreservation.data
 
 data class Booking(
+
     val id: Int,
     val spaceId: Int,
     val spaceName: String,
