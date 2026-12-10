@@ -60,7 +60,6 @@ object SpaceRepository {
         )
     )
 
-    fun getSpaces(): List<Space> = spaces
 
     fun getSpaces(name: String? = null): List<Space> =
         if (name.isNullOrBlank()) spaces
