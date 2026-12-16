@@ -1,4 +1,7 @@
 package com.example.spacesreservation.ui.navigation
 
-class Routes {
+sealed class Routes(val route: String){
+    object EditProfile : Routes( route = "edit_profile")
+    object ShowProfile : Routes( route = "show_profile")
+
 }

@@ -13,7 +13,9 @@ data class Space(
     val type: SpaceType,
     val capacity: Int,
     val pricePerHour: Double
-)
+) {
+    val category: String
+}
 
 object SpaceRepository {
 
